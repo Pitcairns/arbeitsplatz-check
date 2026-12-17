@@ -2,7 +2,7 @@
 
 A Windows desktop toolkit for workstation checks, repair tickets, device handover and file backups. The interface supports **Türkçe**, **Deutsch** and **English**.
 
-[Download the Windows ZIP](https://github.com/Pitcairns/arbeitsplatz-check/releases/download/v5.0.0/WorkstationPro-5.0.zip) · [Standalone EXE](https://github.com/Pitcairns/arbeitsplatz-check/releases/download/v5.0.0/WCP500.exe) · [Release notes and checksums](https://github.com/Pitcairns/arbeitsplatz-check/releases/tag/v5.0.0)
+[Download the Windows ZIP](https://raw.githubusercontent.com/Pitcairns/arbeitsplatz-check/v5.0.0/downloads/WorkstationPro-5.0.zip) · [Standalone EXE](https://raw.githubusercontent.com/Pitcairns/arbeitsplatz-check/v5.0.0/downloads/WCP500.exe) · [Release notes and checksums](https://github.com/Pitcairns/arbeitsplatz-check/releases/tag/v5.0.0)
 
 The original [PowerShell checklist](Arbeitsplatz-Check.ps1) remains available. The desktop app runs independently.
 
